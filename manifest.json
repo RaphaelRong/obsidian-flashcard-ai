@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-flashcard-ai",
+  "name": "Flashcard AI Quiz",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Generate and quiz flashcards from #flashcard notes with AI.",
+  "author": "Rong Hao",
+  "authorUrl": "https://github.com/RaphaelRong",
+  "isDesktopOnly": false
+}

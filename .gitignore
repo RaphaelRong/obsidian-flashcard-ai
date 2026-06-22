@@ -1,0 +1,17 @@
+node_modules/
+
+# Build / temp
+dist/
+*.log
+.DS_Store
+
+# Local env/secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Obsidian local plugin data (if copied in)
+data/
+last-generation-report.json
